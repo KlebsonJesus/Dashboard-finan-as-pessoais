@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: #f4f7f6;
+    padding: 20px;
+    color: #333;
+}
+
+.app-container {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Barra Lateral */
+.painel-controle {
+    width: 300px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    height: fit-content;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.campo-salario input,
+.novo-gasto input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Dashboard Principal */
+.dashboard {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.resumo-topo {
+    display: flex;
+    gap: 20px;
+}
+
+.stat-card {
+    flex: 1;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.conteudo-flex {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.lista-campos {
+    flex: 1;
+    display: grid;
+    gap: 10px;
+}
+
+/* Item de Gasto Criado */
+.item-gasto {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #3498db;
+}
+
+.item-gasto input {
+    width: 100px;
+    padding: 5px;
+    text-align: right;
+    border: 1px solid #eee;
+}
+
+.grafico-box {
+    width: 400px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+}
